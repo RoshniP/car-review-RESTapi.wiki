@@ -11,7 +11,7 @@ If you are running in local env then URL→ [http://localhost:8080/](http://loca
 ### Register
 
 ```jsx
-POST /api/auth/auth/register
+POST /api/auth/register
 ```
 
 ```json
@@ -26,7 +26,7 @@ POST /api/auth/auth/register
 ### Login
 
 ```jsx
-POST /api/auth/auth/login
+POST /api/auth/login
 ```
 
 > Body
@@ -39,7 +39,7 @@ password:Test@123
 ### Verify-otp
 
 ```jsx
-POST /api/auth/auth/verify-otp
+POST /api/auth/verify-otp
 ```
 
 > Body
@@ -52,7 +52,7 @@ otp:5611
 ### Resend-verify-otp
 
 ```jsx
-POST /api/auth/auth/resend-verify-otp
+POST /api/auth/resend-verify-otp
 ```
 
 > Body
