@@ -63,4 +63,4 @@ Press CTRL + C to stop the process.`
 
 You can set custom rules for eslint in `.eslintrc.json` file, Added at project root.
 
-# 🚢 [Deployment](How%20to%20Deploy%20a9da6c5b84424f20b59029a795e4bb09/how%20e66985910a1d4190ad658ed4a2f50bb1.md)
+# 🚢 [Deployment](https://github.com/RoshniP/car-review-RESTapi/wiki/How-to-Deploy)
