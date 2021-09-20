@@ -14,8 +14,7 @@ Build with NodeJs and MongoDB
 ### 
 ### 📖 [Project Structure](https://github.com/RoshniP/car-review-RESTapi/wiki/Project-Structure)
 
-## Usage
-
 ---
+## Usage
 
 ### 📝 [How to Use ](https://github.com/RoshniP/car-review-RESTapi/wiki/How-to-Use)
